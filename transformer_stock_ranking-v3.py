@@ -398,3 +398,4 @@ if __name__ == "__main__":
     print(score_data.head())
     logger.info("开始评估分数")
     result = M.bigalpha_eval._latest(factor_data=score_data, show=True)
+#uuiahfdiahdifhaishhudu
